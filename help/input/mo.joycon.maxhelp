@@ -4,13 +4,13 @@
 		"appversion" : 		{
 			"major" : 8,
 			"minor" : 6,
-			"revision" : 2,
+			"revision" : 4,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 34.0, 87.0, 744.0, 672.0 ],
+		"rect" : [ 34.0, 87.0, 744.0, 654.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -41,435 +41,353 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-62",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 672.0, 627.0, 22.0, 21.0 ],
-					"text" : "jR",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-63",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 644.0, 627.0, 22.0, 21.0 ],
-					"text" : "jL",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-64",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 611.0, 627.0, 24.0, 21.0 ],
-					"presentation_linecount" : 2,
-					"text" : "R↑",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-65",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 581.0, 627.0, 24.0, 21.0 ],
-					"text" : "R↓",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
 					"id" : "obj-68",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 671.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 671.0, 601.0, 24.0, 24.0 ],
+					"text" : "22",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "22"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-69",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 641.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 641.0, 601.0, 24.0, 24.0 ],
+					"text" : "21",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "21"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-70",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 611.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 611.0, 601.0, 24.0, 24.0 ],
+					"text" : "20",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "20"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-71",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 581.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-59",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 371.5, 627.0, 23.0, 21.0 ],
-					"text" : "R+",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-58",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 343.5, 627.0, 19.0, 21.0 ],
-					"text" : "L-",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-56",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 552.0, 627.0, 22.0, 21.0 ],
-					"text" : "L↑",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-57",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 522.0, 627.0, 22.0, 21.0 ],
-					"presentation_linecount" : 2,
-					"text" : "L↓",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-54",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 491.5, 627.0, 23.0, 21.0 ],
-					"presentation_linecount" : 2,
-					"text" : "ZR",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-55",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 463.5, 627.0, 19.0, 21.0 ],
-					"text" : "R",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-52",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 432.0, 627.0, 22.0, 21.0 ],
-					"presentation_linecount" : 2,
-					"text" : "ZL",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-53",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 403.5, 627.0, 19.0, 21.0 ],
-					"text" : "L",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-50",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 313.5, 627.0, 19.0, 21.0 ],
-					"text" : "+",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-51",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 283.5, 627.0, 19.0, 21.0 ],
-					"text" : "-",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-46",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 133.5, 627.0, 19.0, 21.0 ],
-					"text" : "Y",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-47",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 103.5, 627.0, 19.0, 21.0 ],
-					"text" : "X",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-48",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 73.5, 627.0, 19.0, 21.0 ],
-					"text" : "B",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-49",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 43.5, 627.0, 19.0, 21.0 ],
-					"text" : "A",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-42",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 253.0, 627.0, 19.0, 21.0 ],
-					"text" : "→",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-45",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 223.0, 627.0, 19.0, 21.0 ],
-					"text" : "←",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-41",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 193.0, 627.0, 19.0, 21.0 ],
-					"text" : "↓",
-					"textjustification" : 1
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontname" : "Ableton Sans Medium",
-					"id" : "obj-40",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 163.0, 627.0, 19.0, 21.0 ],
-					"text" : "↑",
-					"textjustification" : 1
+					"patching_rect" : [ 581.0, 601.0, 24.0, 24.0 ],
+					"text" : "19",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "19"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-14",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 551.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 551.0, 601.0, 24.0, 24.0 ],
+					"text" : "18",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "18"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-20",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 521.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 521.0, 601.0, 24.0, 24.0 ],
+					"text" : "17",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "17"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-35",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 491.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 491.0, 601.0, 24.0, 24.0 ],
+					"text" : "16",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "16"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-36",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 461.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 461.0, 601.0, 24.0, 24.0 ],
+					"text" : "15",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "15"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-37",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 431.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 431.0, 601.0, 24.0, 24.0 ],
+					"text" : "14",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "14"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-38",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 401.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 401.0, 601.0, 24.0, 24.0 ],
+					"text" : "13",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "13"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-39",
-					"maxclass" : "toggle",
+					"maxclass" : "textbutton",
+					"mode" : 1,
 					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 371.0, 598.0, 24.0, 24.0 ]
+					"patching_rect" : [ 371.0, 601.0, 24.0, 24.0 ],
+					"text" : "12",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "12"
 				}
 
 			}
 , 			{
 				"box" : 				{
-					"id" : "obj-6",
-					"maxclass" : "newobj",
-					"numinlets" : 5,
-					"numoutlets" : 1,
-					"outlettype" : [ "" ],
-					"patching_rect" : [ 351.5, 373.0, 95.0, 23.0 ],
-					"text" : "zmap -1 1 0 127"
+					"id" : "obj-32",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 341.0, 601.0, 24.0, 24.0 ],
+					"text" : "11",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "11"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-33",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 311.0, 601.0, 24.0, 24.0 ],
+					"text" : "10",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "10"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-34",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 281.0, 601.0, 24.0, 24.0 ],
+					"text" : "9",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "9"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-26",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 251.0, 601.0, 24.0, 24.0 ],
+					"text" : "8",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-27",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 221.0, 601.0, 24.0, 24.0 ],
+					"text" : "7",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-29",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 191.0, 601.0, 24.0, 24.0 ],
+					"text" : "6",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-31",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 161.0, 601.0, 24.0, 24.0 ],
+					"text" : "5",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-23",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 131.0, 601.0, 24.0, 24.0 ],
+					"text" : "4",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-25",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 101.0, 601.0, 24.0, 24.0 ],
+					"text" : "3",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-22",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 71.0, 601.0, 24.0, 24.0 ],
+					"text" : "2",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-21",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 41.0, 601.0, 24.0, 24.0 ],
+					"text" : "1",
+					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+					"texton" : "1"
 				}
 
 			}
@@ -481,7 +399,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 377.5, 519.0, 49.0, 35.0 ],
+					"patching_rect" : [ 378.0, 517.0, 49.0, 35.0 ],
 					"text" : "joystick\nR",
 					"textjustification" : 1
 				}
@@ -495,7 +413,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "int", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 351.5, 413.0, 100.0, 100.0 ]
+					"patching_rect" : [ 352.0, 411.0, 100.0, 100.0 ]
 				}
 
 			}
@@ -506,140 +424,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 236.0, 331.5, 135.0, 23.0 ],
+					"patching_rect" : [ 236.0, 371.0, 135.0, 23.0 ],
 					"text" : "zl.slice 2"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-32",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 341.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-33",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 311.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-34",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 281.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-26",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 251.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-27",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 221.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-29",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 191.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-31",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 161.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-23",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 131.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-25",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 101.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-22",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 71.0, 598.0, 24.0, 24.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-21",
-					"maxclass" : "toggle",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "int" ],
-					"parameter_enable" : 0,
-					"patching_rect" : [ 41.0, 598.0, 24.0, 24.0 ]
 				}
 
 			}
@@ -650,8 +436,8 @@
 					"numinlets" : 5,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 236.0, 373.0, 95.0, 23.0 ],
-					"text" : "zmap -1 1 0 127"
+					"patching_rect" : [ 236.0, 331.0, 91.0, 23.0 ],
+					"text" : "zmap 0 1 0 127"
 				}
 
 			}
@@ -663,7 +449,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 262.0, 519.0, 49.0, 35.0 ],
+					"patching_rect" : [ 262.0, 517.0, 49.0, 35.0 ],
 					"text" : "joystick\nL",
 					"textjustification" : 1
 				}
@@ -677,7 +463,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "int", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 236.0, 413.0, 100.0, 100.0 ]
+					"patching_rect" : [ 236.0, 411.0, 100.0, 100.0 ]
 				}
 
 			}
@@ -736,7 +522,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 179.5, 518.0, 32.0, 21.0 ],
+					"patching_rect" : [ 180.0, 516.0, 32.0, 21.0 ],
 					"text" : "gyro",
 					"textjustification" : 1
 				}
@@ -749,7 +535,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 112.0, 518.0, 37.0, 21.0 ],
+					"patching_rect" : [ 112.0, 516.0, 37.0, 21.0 ],
 					"text" : "accel",
 					"textjustification" : 1
 				}
@@ -764,7 +550,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 171.0, 373.0, 49.0, 140.0 ],
+					"patching_rect" : [ 171.0, 371.0, 49.0, 140.0 ],
 					"setstyle" : 1,
 					"signed" : 1,
 					"size" : 3
@@ -780,7 +566,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 106.0, 373.0, 49.0, 140.0 ],
+					"patching_rect" : [ 106.0, 371.0, 49.0, 140.0 ],
 					"setstyle" : 3,
 					"size" : 3
 				}
@@ -925,7 +711,8 @@
  ],
 		"lines" : [ 			{
 				"patchline" : 				{
-					"destination" : [ "obj-2", 0 ],
+					"destination" : [ "obj-18", 0 ],
+					"midpoints" : [ 245.5, 315.0, 245.5, 315.0 ],
 					"source" : [ "obj-1", 3 ]
 				}
 
@@ -988,22 +775,24 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-15", 0 ],
-					"midpoints" : [ 245.5, 397.0, 245.5, 397.0 ],
+					"destination" : [ "obj-2", 0 ],
+					"midpoints" : [ 245.5, 357.0, 245.5, 357.0 ],
 					"source" : [ "obj-18", 0 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-18", 0 ],
+					"destination" : [ "obj-15", 0 ],
+					"midpoints" : [ 245.5, 397.0, 245.5, 397.0 ],
 					"source" : [ "obj-2", 0 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-6", 0 ],
+					"destination" : [ "obj-8", 0 ],
+					"midpoints" : [ 361.5, 397.0, 361.5, 397.0 ],
 					"source" : [ "obj-2", 1 ]
 				}
 
@@ -1018,15 +807,8 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-8", 0 ],
-					"midpoints" : [ 361.0, 397.0, 361.0, 397.0 ],
-					"source" : [ "obj-6", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
 					"destination" : [ "obj-14", 0 ],
+					"midpoints" : [ 560.5, 582.0, 560.5, 582.0 ],
 					"source" : [ "obj-9", 17 ]
 				}
 
@@ -1034,6 +816,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-20", 0 ],
+					"midpoints" : [ 530.5, 582.0, 530.5, 582.0 ],
 					"source" : [ "obj-9", 16 ]
 				}
 
@@ -1129,6 +912,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-35", 0 ],
+					"midpoints" : [ 500.5, 582.0, 500.5, 582.0 ],
 					"source" : [ "obj-9", 15 ]
 				}
 
@@ -1136,6 +920,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-36", 0 ],
+					"midpoints" : [ 470.5, 582.0, 470.5, 582.0 ],
 					"source" : [ "obj-9", 14 ]
 				}
 
@@ -1143,6 +928,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-37", 0 ],
+					"midpoints" : [ 440.5, 582.0, 440.5, 582.0 ],
 					"source" : [ "obj-9", 13 ]
 				}
 
@@ -1150,6 +936,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-38", 0 ],
+					"midpoints" : [ 410.5, 582.0, 410.5, 582.0 ],
 					"source" : [ "obj-9", 12 ]
 				}
 
@@ -1157,6 +944,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-39", 0 ],
+					"midpoints" : [ 380.5, 582.0, 380.5, 582.0 ],
 					"source" : [ "obj-9", 11 ]
 				}
 
@@ -1164,6 +952,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-68", 0 ],
+					"midpoints" : [ 680.5, 582.0, 680.5, 582.0 ],
 					"source" : [ "obj-9", 21 ]
 				}
 
@@ -1171,6 +960,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-69", 0 ],
+					"midpoints" : [ 650.5, 582.0, 650.5, 582.0 ],
 					"source" : [ "obj-9", 20 ]
 				}
 
@@ -1178,6 +968,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-70", 0 ],
+					"midpoints" : [ 620.5, 582.0, 620.5, 582.0 ],
 					"source" : [ "obj-9", 19 ]
 				}
 
@@ -1185,26 +976,61 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-71", 0 ],
+					"midpoints" : [ 590.5, 582.0, 590.5, 582.0 ],
 					"source" : [ "obj-9", 18 ]
 				}
 
 			}
  ],
 		"parameters" : 		{
-			"obj-1::obj-26" : [ "live.text[1]", "live.text", 0 ],
+			"obj-1::obj-26" : [ "live.text[16]", "live.text", 0 ],
 			"obj-1::obj-28" : [ "live.text[5]", "live.text", 0 ],
-			"obj-1::obj-30" : [ "live.text[3]", "live.text", 0 ],
-			"obj-1::obj-31" : [ "live.text[4]", "live.text", 0 ],
+			"obj-1::obj-30" : [ "live.text[15]", "live.text", 0 ],
+			"obj-1::obj-31" : [ "live.text[17]", "live.text", 0 ],
 			"obj-1::obj-36" : [ "live.text[859]", "live.text", 0 ],
 			"obj-1::obj-4" : [ "live.text[953]", "live.text", 0 ],
 			"obj-1::obj-41" : [ "live.text[858]", "live.text", 0 ],
 			"obj-1::obj-45" : [ "live.text[931]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-25::obj-13" : [ "live.numbox[4]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-25::obj-15" : [ "live.text[7]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-12::obj-13" : [ "live.numbox[21]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-12::obj-15" : [ "live.text[26]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-25::obj-13" : [ "live.numbox[8]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-25::obj-15" : [ "live.text[9]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-4::obj-12" : [ "live.text[18]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-4::obj-13" : [ "live.numbox[9]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-5::obj-12" : [ "live.text[21]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-5::obj-13" : [ "live.numbox[16]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-6::obj-12" : [ "live.text[22]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-6::obj-13" : [ "live.numbox[17]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-7::obj-12" : [ "live.text[23]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-7::obj-13" : [ "live.numbox[18]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-8::obj-13" : [ "live.numbox[19]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-8::obj-15" : [ "live.text[24]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-9::obj-13" : [ "live.numbox[20]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-9::obj-15" : [ "live.text[25]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-30::obj-13" : [ "live.numbox[310]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-61::obj-30::obj-15" : [ "live.text[263]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-31::obj-13" : [ "live.numbox[1]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-61::obj-31::obj-15" : [ "live.text[1]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-3::obj-12" : [ "live.text[20]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-3::obj-13" : [ "live.numbox[13]", "live.numbox", 0 ],
 			"obj-1::obj-49::obj-61::obj-49::obj-13" : [ "live.numbox[87]", "live.numbox", 0 ],
 			"obj-1::obj-49::obj-61::obj-49::obj-15" : [ "live.text[171]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-4::obj-12" : [ "live.text[19]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-4::obj-13" : [ "live.numbox[12]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-61::obj-7::obj-12" : [ "live.text[34]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-7::obj-13" : [ "live.numbox[11]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-71::obj-14::obj-13" : [ "live.numbox[14]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-71::obj-14::obj-15" : [ "live.text[7]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-15::obj-13" : [ "live.numbox[15]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-71::obj-15::obj-15" : [ "live.text[8]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-3::obj-12" : [ "live.text[33]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-3::obj-13" : [ "live.numbox[10]", "live.numbox", 0 ],
 			"obj-1::obj-49::obj-71::obj-49::obj-13" : [ "live.numbox[3]", "live.numbox", 0 ],
 			"obj-1::obj-49::obj-71::obj-49::obj-15" : [ "live.text[6]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-4::obj-12" : [ "live.text[32]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-4::obj-13" : [ "live.numbox[26]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-71::obj-7::obj-12" : [ "live.text[31]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-7::obj-13" : [ "live.numbox[25]", "live.numbox", 0 ],
 			"parameterbanks" : 			{
 				"0" : 				{
 					"index" : 0,
@@ -1217,7 +1043,7 @@
 			"parameter_overrides" : 			{
 				"obj-1::obj-26" : 				{
 					"parameter_invisible" : 0,
-					"parameter_longname" : "live.text[1]",
+					"parameter_longname" : "live.text[16]",
 					"parameter_modmode" : 0,
 					"parameter_type" : 2,
 					"parameter_unitstyle" : 10
@@ -1233,7 +1059,7 @@
 ,
 				"obj-1::obj-30" : 				{
 					"parameter_invisible" : 0,
-					"parameter_longname" : "live.text[3]",
+					"parameter_longname" : "live.text[15]",
 					"parameter_modmode" : 0,
 					"parameter_type" : 2,
 					"parameter_unitstyle" : 10
@@ -1241,7 +1067,7 @@
 ,
 				"obj-1::obj-31" : 				{
 					"parameter_invisible" : 0,
-					"parameter_longname" : "live.text[4]",
+					"parameter_longname" : "live.text[17]",
 					"parameter_modmode" : 0,
 					"parameter_type" : 2,
 					"parameter_unitstyle" : 10
@@ -1263,12 +1089,132 @@
 					"parameter_longname" : "live.text[931]"
 				}
 ,
+				"obj-1::obj-49::obj-5::obj-12::obj-13" : 				{
+					"parameter_longname" : "live.numbox[21]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-12::obj-15" : 				{
+					"parameter_longname" : "live.text[26]"
+				}
+,
 				"obj-1::obj-49::obj-5::obj-25::obj-13" : 				{
-					"parameter_longname" : "live.numbox[4]"
+					"parameter_longname" : "live.numbox[8]"
 				}
 ,
 				"obj-1::obj-49::obj-5::obj-25::obj-15" : 				{
+					"parameter_longname" : "live.text[9]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-4::obj-12" : 				{
+					"parameter_longname" : "live.text[18]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-4::obj-13" : 				{
+					"parameter_longname" : "live.numbox[9]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-5::obj-12" : 				{
+					"parameter_longname" : "live.text[21]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-5::obj-13" : 				{
+					"parameter_longname" : "live.numbox[16]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-6::obj-12" : 				{
+					"parameter_longname" : "live.text[22]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-6::obj-13" : 				{
+					"parameter_longname" : "live.numbox[17]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-7::obj-12" : 				{
+					"parameter_longname" : "live.text[23]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-7::obj-13" : 				{
+					"parameter_longname" : "live.numbox[18]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-8::obj-13" : 				{
+					"parameter_longname" : "live.numbox[19]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-8::obj-15" : 				{
+					"parameter_longname" : "live.text[24]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-9::obj-13" : 				{
+					"parameter_longname" : "live.numbox[20]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-9::obj-15" : 				{
+					"parameter_longname" : "live.text[25]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-31::obj-13" : 				{
+					"parameter_longname" : "live.numbox[1]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-31::obj-15" : 				{
+					"parameter_longname" : "live.text[1]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-3::obj-12" : 				{
+					"parameter_longname" : "live.text[20]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-3::obj-13" : 				{
+					"parameter_longname" : "live.numbox[13]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-49::obj-13" : 				{
+					"parameter_longname" : "live.numbox[87]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-49::obj-15" : 				{
+					"parameter_longname" : "live.text[171]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-4::obj-12" : 				{
+					"parameter_longname" : "live.text[19]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-4::obj-13" : 				{
+					"parameter_longname" : "live.numbox[12]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-7::obj-12" : 				{
+					"parameter_longname" : "live.text[34]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-7::obj-13" : 				{
+					"parameter_longname" : "live.numbox[11]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-14::obj-13" : 				{
+					"parameter_longname" : "live.numbox[14]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-14::obj-15" : 				{
 					"parameter_longname" : "live.text[7]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-15::obj-13" : 				{
+					"parameter_longname" : "live.numbox[15]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-15::obj-15" : 				{
+					"parameter_longname" : "live.text[8]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-3::obj-12" : 				{
+					"parameter_longname" : "live.text[33]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-3::obj-13" : 				{
+					"parameter_longname" : "live.numbox[10]"
 				}
 ,
 				"obj-1::obj-49::obj-71::obj-49::obj-13" : 				{
@@ -1277,6 +1223,22 @@
 ,
 				"obj-1::obj-49::obj-71::obj-49::obj-15" : 				{
 					"parameter_longname" : "live.text[6]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-4::obj-12" : 				{
+					"parameter_longname" : "live.text[32]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-4::obj-13" : 				{
+					"parameter_longname" : "live.numbox[26]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-7::obj-12" : 				{
+					"parameter_longname" : "live.text[31]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-7::obj-13" : 				{
+					"parameter_longname" : "live.numbox[25]"
 				}
 
 			}
@@ -1288,6 +1250,13 @@
 				"name" : "a-mo.settings.maxpat",
 				"bootpath" : "~/Documents/Max 8/Packages/modulo/misc/abstractions",
 				"patcherrelativepath" : "../../../modulo/misc/abstractions",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "mo.denoise.maxpat",
+				"bootpath" : "~/Documents/Max 8/Packages/modulo-plus/patchers/transform",
+				"patcherrelativepath" : "../../patchers/transform",
 				"type" : "JSON",
 				"implicit" : 1
 			}
