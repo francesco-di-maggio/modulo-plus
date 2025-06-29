@@ -71,7 +71,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 427.0, 690.0, 471.0, 23.0 ],
-					"text" : "0.01 0.34 0.34 0.67 0.67 1"
+					"text" : "0.01 0.3 0.3 0.6 0.6 1"
 				}
 
 			}
@@ -374,7 +374,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 238.0, 166.700002461671829, 20.0, 20.0 ],
 					"rounded" : 60.0,
-					"text" : "1",
+					"text" : "2",
 					"textcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
 					"textoncolor" : [ 1.0, 1.0, 1.0, 1.0 ],
 					"textovercolor" : [ 0.1, 0.1, 0.1, 1.0 ],
@@ -543,7 +543,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 831.0, 179.0, 20.0, 20.0 ],
 					"rounded" : 60.0,
-					"text" : "2",
+					"text" : "1",
 					"textcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
 					"textoncolor" : [ 1.0, 1.0, 1.0, 1.0 ],
 					"textovercolor" : [ 0.1, 0.1, 0.1, 1.0 ],
@@ -804,7 +804,7 @@
 
 			}
  ],
-		"originid" : "pat-90070",
+		"originid" : "pat-1384",
 		"parameters" : 		{
 			"obj-2::obj-20" : [ "live.numbox[1]", "live.dial[12]", 0 ],
 			"obj-2::obj-24" : [ "live.numbox[2]", "live.dial[12]", 0 ],

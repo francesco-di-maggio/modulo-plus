@@ -4,13 +4,13 @@
 		"appversion" : 		{
 			"major" : 9,
 			"minor" : 0,
-			"revision" : 4,
+			"revision" : 5,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 0.0, 59.0, 1246.0, 735.0 ],
+		"rect" : [ 0.0, 62.0, 1406.0, 836.0 ],
 		"openrect" : [ 0.0, 0.0, 70.0, 62.0 ],
 		"openinpresentation" : 1,
 		"default_fontname" : "Ableton Sans Medium",
@@ -261,18 +261,6 @@
 			}
 , 			{
 				"box" : 				{
-					"id" : "obj-2",
-					"maxclass" : "newobj",
-					"numinlets" : 2,
-					"numoutlets" : 2,
-					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 23.809526860713959, 466.666726469993591, 59.0, 23.0 ],
-					"text" : "zl.change"
-				}
-
-			}
-, 			{
-				"box" : 				{
 					"id" : "obj-20",
 					"maxclass" : "newobj",
 					"numinlets" : 1,
@@ -459,10 +447,9 @@
 ,
 						"valueof" : 						{
 							"parameter_enum" : [ "val1", "val2" ],
-							"parameter_longname" : "live.text[42]",
+							"parameter_longname" : "live.text[12]",
 							"parameter_mmax" : 1,
 							"parameter_modmode" : 0,
-							"parameter_osc_name" : "<default>",
 							"parameter_shortname" : "live.text",
 							"parameter_type" : 2
 						}
@@ -567,7 +554,7 @@
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 23.809526860713959, 514.285780191421509, 30.0, 30.0 ]
+					"patching_rect" : [ 24.0, 483.0, 30.0, 30.0 ]
 				}
 
 			}
@@ -615,10 +602,9 @@
 						"valueof" : 						{
 							"parameter_initial" : [ 0.05 ],
 							"parameter_initial_enable" : 1,
-							"parameter_longname" : "live.numbox[31]",
+							"parameter_longname" : "live.numbox[20]",
 							"parameter_mmax" : 1.0,
 							"parameter_modmode" : 0,
-							"parameter_osc_name" : "<default>",
 							"parameter_shortname" : "live.numbox",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 1
@@ -653,8 +639,8 @@
  ],
 		"lines" : [ 			{
 				"patchline" : 				{
-					"destination" : [ "obj-2", 0 ],
-					"midpoints" : [ 94.02381843328476, 453.0, 33.309526860713959, 453.0 ],
+					"destination" : [ "obj-55", 0 ],
+					"midpoints" : [ 94.02381843328476, 468.0, 33.5, 468.0 ],
 					"source" : [ "obj-1", 1 ]
 				}
 
@@ -727,8 +713,8 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-2", 0 ],
-					"midpoints" : [ 33.309526860713959, 438.0, 33.309526860713959, 438.0 ],
+					"destination" : [ "obj-55", 0 ],
+					"midpoints" : [ 33.309526860713959, 438.0, 33.5, 438.0 ],
 					"source" : [ "obj-14", 0 ]
 				}
 
@@ -772,14 +758,6 @@
 					"destination" : [ "obj-18", 0 ],
 					"midpoints" : [ 46.5, 78.0, 46.5, 78.0 ],
 					"source" : [ "obj-19", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-55", 0 ],
-					"midpoints" : [ 33.309526860713959, 492.0, 33.309526860713959, 492.0 ],
-					"source" : [ "obj-2", 0 ]
 				}
 
 			}
@@ -1004,7 +982,7 @@
 
 			}
  ],
-		"originid" : "pat-4131"
+		"originid" : "pat-1557"
 	}
 
 }

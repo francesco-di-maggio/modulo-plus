@@ -4,13 +4,13 @@
 		"appversion" : 		{
 			"major" : 9,
 			"minor" : 0,
-			"revision" : 4,
+			"revision" : 5,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 284.0, -851.0, 744.0, 654.0 ],
+		"rect" : [ 100.0, -851.0, 744.0, 654.0 ],
 		"default_fontname" : "Ableton Sans Medium",
 		"gridonopen" : 2,
 		"gridsize" : [ 10.0, 10.0 ],
@@ -669,8 +669,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 41.0, 167.0, 24.0, 24.0 ],
-					"svg" : ""
+					"patching_rect" : [ 41.0, 167.0, 24.0, 24.0 ]
 				}
 
 			}
@@ -960,7 +959,7 @@
 
 			}
  ],
-		"originid" : "pat-3871",
+		"originid" : "pat-1441",
 		"parameters" : 		{
 			"obj-1::obj-26" : [ "live.text[16]", "live.text", 0 ],
 			"obj-1::obj-28" : [ "live.text[5]", "live.text", 0 ],
@@ -970,46 +969,46 @@
 			"obj-1::obj-4" : [ "live.text[953]", "live.text", 0 ],
 			"obj-1::obj-41" : [ "live.text[858]", "live.text", 0 ],
 			"obj-1::obj-45" : [ "live.text[931]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-12::obj-13" : [ "live.numbox[19]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-12::obj-15" : [ "live.text[11]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-25::obj-13" : [ "live.numbox[16]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-25::obj-15" : [ "live.text[47]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-4::obj-12" : [ "live.text[42]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-4::obj-13" : [ "live.numbox[31]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-5::obj-12" : [ "live.text[22]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-5::obj-13" : [ "live.numbox[10]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-6::obj-12" : [ "live.text[23]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-6::obj-13" : [ "live.numbox[11]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-7::obj-12" : [ "live.text[24]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-7::obj-13" : [ "live.numbox[12]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-8::obj-13" : [ "live.numbox[17]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-8::obj-15" : [ "live.text[9]", "live.text", 0 ],
-			"obj-1::obj-49::obj-5::obj-9::obj-13" : [ "live.numbox[18]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-5::obj-9::obj-15" : [ "live.text[10]", "live.text", 0 ],
-			"obj-1::obj-49::obj-61::obj-30::obj-13" : [ "live.numbox[310]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-61::obj-30::obj-15" : [ "live.text[263]", "live.text", 0 ],
-			"obj-1::obj-49::obj-61::obj-31::obj-13" : [ "live.numbox[1]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-61::obj-31::obj-15" : [ "live.text[1]", "live.text", 0 ],
-			"obj-1::obj-49::obj-61::obj-3::obj-12" : [ "live.text[21]", "live.text", 0 ],
-			"obj-1::obj-49::obj-61::obj-3::obj-13" : [ "live.numbox[9]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-61::obj-49::obj-13" : [ "live.numbox[87]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-61::obj-49::obj-15" : [ "live.text[171]", "live.text", 0 ],
-			"obj-1::obj-49::obj-61::obj-4::obj-12" : [ "live.text[20]", "live.text", 0 ],
-			"obj-1::obj-49::obj-61::obj-4::obj-13" : [ "live.numbox[8]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-61::obj-7::obj-12" : [ "live.text[13]", "live.text", 0 ],
-			"obj-1::obj-49::obj-61::obj-7::obj-13" : [ "live.numbox[7]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-71::obj-14::obj-13" : [ "live.numbox[14]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-71::obj-14::obj-15" : [ "live.text[7]", "live.text", 0 ],
-			"obj-1::obj-49::obj-71::obj-15::obj-13" : [ "live.numbox[15]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-71::obj-15::obj-15" : [ "live.text[8]", "live.text", 0 ],
-			"obj-1::obj-49::obj-71::obj-3::obj-12" : [ "live.text[12]", "live.text", 0 ],
-			"obj-1::obj-49::obj-71::obj-3::obj-13" : [ "live.numbox[20]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-12::obj-13" : [ "live.numbox[57]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-12::obj-15" : [ "live.text[56]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-13::obj-13" : [ "live.text[49]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-13::obj-16" : [ "live.text[52]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-13::obj-18" : [ "live.text[51]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-13::obj-37" : [ "live.text[50]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-13::obj-8" : [ "live.numbox[47]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-16::obj-13" : [ "live.text[53]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-16::obj-16" : [ "live.text[62]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-16::obj-18" : [ "live.text[61]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-16::obj-37" : [ "live.text[54]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-16::obj-8" : [ "live.numbox[4]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-25::obj-13" : [ "live.numbox[15]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-25::obj-15" : [ "live.text[75]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-2::obj-13" : [ "live.text[66]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-2::obj-16" : [ "live.text[98]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-2::obj-18" : [ "live.text[59]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-2::obj-37" : [ "live.text[60]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-2::obj-8" : [ "live.numbox[91]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-3::obj-13" : [ "live.text[47]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-3::obj-16" : [ "live.text[46]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-3::obj-18" : [ "live.text[2]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-3::obj-37" : [ "live.text[48]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-3::obj-8" : [ "live.numbox[46]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-8::obj-13" : [ "live.numbox[59]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-8::obj-15" : [ "live.text[88]", "live.text", 0 ],
+			"obj-1::obj-49::obj-5::obj-9::obj-13" : [ "live.numbox[58]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-5::obj-9::obj-15" : [ "live.text[55]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-30::obj-13" : [ "live.numbox[61]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-61::obj-30::obj-15" : [ "live.text[57]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-31::obj-13" : [ "live.numbox[62]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-61::obj-31::obj-15" : [ "live.text[58]", "live.text", 0 ],
+			"obj-1::obj-49::obj-61::obj-49::obj-13" : [ "live.numbox[60]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-61::obj-49::obj-15" : [ "live.text[65]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-14::obj-13" : [ "live.numbox[23]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-71::obj-14::obj-15" : [ "live.text[30]", "live.text", 0 ],
+			"obj-1::obj-49::obj-71::obj-15::obj-13" : [ "live.numbox[22]", "live.numbox", 0 ],
+			"obj-1::obj-49::obj-71::obj-15::obj-15" : [ "live.text[29]", "live.text", 0 ],
 			"obj-1::obj-49::obj-71::obj-49::obj-13" : [ "live.numbox[3]", "live.numbox", 0 ],
 			"obj-1::obj-49::obj-71::obj-49::obj-15" : [ "live.text[6]", "live.text", 0 ],
-			"obj-1::obj-49::obj-71::obj-4::obj-12" : [ "live.text[19]", "live.text", 0 ],
-			"obj-1::obj-49::obj-71::obj-4::obj-13" : [ "live.numbox[6]", "live.numbox", 0 ],
-			"obj-1::obj-49::obj-71::obj-7::obj-12" : [ "live.text[18]", "live.text", 0 ],
-			"obj-1::obj-49::obj-71::obj-7::obj-13" : [ "live.numbox[5]", "live.numbox", 0 ],
 			"parameterbanks" : 			{
 				"0" : 				{
 					"index" : 0,
@@ -1069,131 +1068,139 @@
 				}
 ,
 				"obj-1::obj-49::obj-5::obj-12::obj-13" : 				{
-					"parameter_longname" : "live.numbox[19]"
+					"parameter_longname" : "live.numbox[57]"
 				}
 ,
 				"obj-1::obj-49::obj-5::obj-12::obj-15" : 				{
-					"parameter_longname" : "live.text[11]"
+					"parameter_longname" : "live.text[56]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-13::obj-13" : 				{
+					"parameter_longname" : "live.text[49]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-13::obj-16" : 				{
+					"parameter_longname" : "live.text[52]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-13::obj-18" : 				{
+					"parameter_longname" : "live.text[51]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-13::obj-37" : 				{
+					"parameter_longname" : "live.text[50]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-13::obj-8" : 				{
+					"parameter_longname" : "live.numbox[47]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-16::obj-13" : 				{
+					"parameter_longname" : "live.text[53]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-16::obj-16" : 				{
+					"parameter_longname" : "live.text[62]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-16::obj-18" : 				{
+					"parameter_longname" : "live.text[61]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-16::obj-37" : 				{
+					"parameter_longname" : "live.text[54]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-16::obj-8" : 				{
+					"parameter_longname" : "live.numbox[4]"
 				}
 ,
 				"obj-1::obj-49::obj-5::obj-25::obj-13" : 				{
-					"parameter_longname" : "live.numbox[16]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-25::obj-15" : 				{
-					"parameter_longname" : "live.text[47]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-4::obj-12" : 				{
-					"parameter_longname" : "live.text[42]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-4::obj-13" : 				{
-					"parameter_longname" : "live.numbox[31]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-5::obj-12" : 				{
-					"parameter_longname" : "live.text[22]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-5::obj-13" : 				{
-					"parameter_longname" : "live.numbox[10]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-6::obj-12" : 				{
-					"parameter_longname" : "live.text[23]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-6::obj-13" : 				{
-					"parameter_longname" : "live.numbox[11]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-7::obj-12" : 				{
-					"parameter_longname" : "live.text[24]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-7::obj-13" : 				{
-					"parameter_longname" : "live.numbox[12]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-8::obj-13" : 				{
-					"parameter_longname" : "live.numbox[17]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-8::obj-15" : 				{
-					"parameter_longname" : "live.text[9]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-9::obj-13" : 				{
-					"parameter_longname" : "live.numbox[18]"
-				}
-,
-				"obj-1::obj-49::obj-5::obj-9::obj-15" : 				{
-					"parameter_longname" : "live.text[10]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-31::obj-13" : 				{
-					"parameter_longname" : "live.numbox[1]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-31::obj-15" : 				{
-					"parameter_longname" : "live.text[1]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-3::obj-12" : 				{
-					"parameter_longname" : "live.text[21]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-3::obj-13" : 				{
-					"parameter_longname" : "live.numbox[9]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-49::obj-13" : 				{
-					"parameter_longname" : "live.numbox[87]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-49::obj-15" : 				{
-					"parameter_longname" : "live.text[171]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-4::obj-12" : 				{
-					"parameter_longname" : "live.text[20]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-4::obj-13" : 				{
-					"parameter_longname" : "live.numbox[8]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-7::obj-12" : 				{
-					"parameter_longname" : "live.text[13]"
-				}
-,
-				"obj-1::obj-49::obj-61::obj-7::obj-13" : 				{
-					"parameter_longname" : "live.numbox[7]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-14::obj-13" : 				{
-					"parameter_longname" : "live.numbox[14]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-14::obj-15" : 				{
-					"parameter_longname" : "live.text[7]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-15::obj-13" : 				{
 					"parameter_longname" : "live.numbox[15]"
 				}
 ,
+				"obj-1::obj-49::obj-5::obj-25::obj-15" : 				{
+					"parameter_longname" : "live.text[75]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-2::obj-16" : 				{
+					"parameter_longname" : "live.text[98]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-3::obj-13" : 				{
+					"parameter_longname" : "live.text[47]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-3::obj-16" : 				{
+					"parameter_longname" : "live.text[46]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-3::obj-18" : 				{
+					"parameter_longname" : "live.text[2]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-3::obj-37" : 				{
+					"parameter_longname" : "live.text[48]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-3::obj-8" : 				{
+					"parameter_longname" : "live.numbox[46]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-8::obj-13" : 				{
+					"parameter_longname" : "live.numbox[59]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-8::obj-15" : 				{
+					"parameter_longname" : "live.text[88]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-9::obj-13" : 				{
+					"parameter_longname" : "live.numbox[58]"
+				}
+,
+				"obj-1::obj-49::obj-5::obj-9::obj-15" : 				{
+					"parameter_longname" : "live.text[55]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-30::obj-13" : 				{
+					"parameter_longname" : "live.numbox[61]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-30::obj-15" : 				{
+					"parameter_longname" : "live.text[57]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-31::obj-13" : 				{
+					"parameter_longname" : "live.numbox[62]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-31::obj-15" : 				{
+					"parameter_longname" : "live.text[58]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-49::obj-13" : 				{
+					"parameter_longname" : "live.numbox[60]"
+				}
+,
+				"obj-1::obj-49::obj-61::obj-49::obj-15" : 				{
+					"parameter_longname" : "live.text[65]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-14::obj-13" : 				{
+					"parameter_longname" : "live.numbox[23]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-14::obj-15" : 				{
+					"parameter_longname" : "live.text[30]"
+				}
+,
+				"obj-1::obj-49::obj-71::obj-15::obj-13" : 				{
+					"parameter_longname" : "live.numbox[22]"
+				}
+,
 				"obj-1::obj-49::obj-71::obj-15::obj-15" : 				{
-					"parameter_longname" : "live.text[8]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-3::obj-12" : 				{
-					"parameter_longname" : "live.text[12]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-3::obj-13" : 				{
-					"parameter_longname" : "live.numbox[20]"
+					"parameter_longname" : "live.text[29]"
 				}
 ,
 				"obj-1::obj-49::obj-71::obj-49::obj-13" : 				{
@@ -1202,22 +1209,6 @@
 ,
 				"obj-1::obj-49::obj-71::obj-49::obj-15" : 				{
 					"parameter_longname" : "live.text[6]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-4::obj-12" : 				{
-					"parameter_longname" : "live.text[19]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-4::obj-13" : 				{
-					"parameter_longname" : "live.numbox[6]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-7::obj-12" : 				{
-					"parameter_longname" : "live.text[18]"
-				}
-,
-				"obj-1::obj-49::obj-71::obj-7::obj-13" : 				{
-					"parameter_longname" : "live.numbox[5]"
 				}
 
 			}
@@ -1233,13 +1224,6 @@
 				"implicit" : 1
 			}
 , 			{
-				"name" : "mo.denoise.maxpat",
-				"bootpath" : "~/Documents/Max 9/Packages/modulo-plus/patchers/transform",
-				"patcherrelativepath" : "../../patchers/transform",
-				"type" : "JSON",
-				"implicit" : 1
-			}
-, 			{
 				"name" : "mo.joycon.maxpat",
 				"bootpath" : "~/Documents/Max 9/Packages/modulo-plus/patchers/input",
 				"patcherrelativepath" : "../../patchers/input",
@@ -1247,9 +1231,16 @@
 				"implicit" : 1
 			}
 , 			{
+				"name" : "mo.minmax.maxpat",
+				"bootpath" : "~/Documents/Max 9/Packages/modulo/patchers/transform",
+				"patcherrelativepath" : "../../../modulo/patchers/transform",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
 				"name" : "mo.resize.js",
-				"bootpath" : "~/Documents/GitHub/tesi/max/tesi/code",
-				"patcherrelativepath" : "../../../../../GitHub/tesi/max/tesi/code",
+				"bootpath" : "~/Documents/Max 9/Packages/modulo/misc/js",
+				"patcherrelativepath" : "../../../modulo/misc/js",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
