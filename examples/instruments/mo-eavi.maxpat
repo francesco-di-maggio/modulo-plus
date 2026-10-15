@@ -4,7 +4,7 @@
 		"appversion" : 		{
 			"major" : 9,
 			"minor" : 0,
-			"revision" : 3,
+			"revision" : 9,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
@@ -45,8 +45,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 231.0, 176.5, 193.0, 22.0 ],
-					"text" : "mo.rms~ @winsize 500 @clock 10",
+					"patching_rect" : [ 231.0, 176.5, 203.0, 22.0 ],
+					"text" : "mo.rms~ 4 @winsize 500 @clock 10",
 					"varname" : "mo.rms~"
 				}
 
@@ -76,7 +76,7 @@
 						"appversion" : 						{
 							"major" : 9,
 							"minor" : 0,
-							"revision" : 3,
+							"revision" : 9,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -438,15 +438,10 @@
 								}
 
 							}
- ],
-						"originid" : "pat-1970"
+ ]
 					}
 ,
 					"patching_rect" : [ 231.0, 100.0, 41.0, 22.0 ],
-					"saved_object_attributes" : 					{
-						"globalpatchername" : ""
-					}
-,
 					"text" : "p eavi"
 				}
 
@@ -537,7 +532,6 @@
 
 			}
  ],
-		"originid" : "pat-1868",
 		"parameters" : 		{
 			"obj-11::obj-52" : [ "live.numbox[292]", "live.numbox", 0 ],
 			"obj-11::obj-6" : [ "live.text[524]", "live.text", 0 ],
@@ -553,7 +547,7 @@
 			"obj-4::obj-107::obj-82" : [ "live.text[84]", "live.text", 0 ],
 			"obj-4::obj-123::obj-35" : [ "live.text[40]", "live.text", 0 ],
 			"obj-4::obj-123::obj-53" : [ "live.numbox[51]", "live.numbox", 0 ],
-			"obj-4::obj-123::obj-82" : [ "live.text[18]", "live.text", 0 ],
+			"obj-4::obj-123::obj-82" : [ "live.text[72]", "live.text", 0 ],
 			"obj-4::obj-16" : [ "live.text[426]", "live.text", 0 ],
 			"obj-4::obj-1::obj-35" : [ "live.text[117]", "live.text", 0 ],
 			"obj-4::obj-1::obj-53" : [ "live.numbox[2]", "live.numbox", 0 ],
@@ -602,70 +596,86 @@
 			"obj-4::obj-82" : [ "live.text[409]", "live.text", 0 ],
 			"obj-4::obj-85" : [ "live.numbox[155]", "live.numbox", 0 ],
 			"obj-7::obj-107::obj-20" : [ "Show Particle Settings[17]", "live.text", 0 ],
+			"obj-7::obj-107::obj-24" : [ "live.text[3]", "live.text", 0 ],
 			"obj-7::obj-107::obj-35" : [ "live.text[50]", "live.text", 0 ],
 			"obj-7::obj-107::obj-8" : [ "live.text[49]", "live.text", 0 ],
 			"obj-7::obj-107::obj-9" : [ "slider-[4]", "slider-[2]", 0 ],
 			"obj-7::obj-123::obj-20" : [ "Show Particle Settings[16]", "live.text", 0 ],
+			"obj-7::obj-123::obj-24" : [ "live.text[1]", "live.text", 0 ],
 			"obj-7::obj-123::obj-35" : [ "live.text[105]", "live.text", 0 ],
 			"obj-7::obj-123::obj-8" : [ "live.text[151]", "live.text", 0 ],
 			"obj-7::obj-123::obj-9" : [ "slider-[2]", "slider-[2]", 0 ],
 			"obj-7::obj-1::obj-20" : [ "Show Particle Settings[2]", "live.text", 0 ],
+			"obj-7::obj-1::obj-24" : [ "live.text[4]", "live.text", 0 ],
 			"obj-7::obj-1::obj-35" : [ "live.text[54]", "live.text", 0 ],
 			"obj-7::obj-1::obj-8" : [ "live.text[51]", "live.text", 0 ],
 			"obj-7::obj-1::obj-9" : [ "slider-[5]", "slider-[2]", 0 ],
 			"obj-7::obj-35" : [ "live.text[183]", "live.text", 0 ],
 			"obj-7::obj-36::obj-20" : [ "Show Particle Settings[3]", "live.text", 0 ],
+			"obj-7::obj-36::obj-24" : [ "live.text[5]", "live.text", 0 ],
 			"obj-7::obj-36::obj-35" : [ "live.text[56]", "live.text", 0 ],
 			"obj-7::obj-36::obj-8" : [ "live.text[55]", "live.text", 0 ],
 			"obj-7::obj-36::obj-9" : [ "slider-[6]", "slider-[2]", 0 ],
 			"obj-7::obj-38" : [ "live.text[184]", "live.text", 0 ],
 			"obj-7::obj-4" : [ "live.text[182]", "live.text", 0 ],
 			"obj-7::obj-40::obj-20" : [ "Show Particle Settings[4]", "live.text", 0 ],
+			"obj-7::obj-40::obj-24" : [ "live.text[18]", "live.text", 0 ],
 			"obj-7::obj-40::obj-35" : [ "live.text[57]", "live.text", 0 ],
 			"obj-7::obj-40::obj-8" : [ "live.text[58]", "live.text", 0 ],
 			"obj-7::obj-40::obj-9" : [ "slider-[7]", "slider-[2]", 0 ],
 			"obj-7::obj-41::obj-20" : [ "Show Particle Settings[5]", "live.text", 0 ],
+			"obj-7::obj-41::obj-24" : [ "live.text[6]", "live.text", 0 ],
 			"obj-7::obj-41::obj-35" : [ "live.text[60]", "live.text", 0 ],
 			"obj-7::obj-41::obj-8" : [ "live.text[59]", "live.text", 0 ],
 			"obj-7::obj-41::obj-9" : [ "slider-[8]", "slider-[2]", 0 ],
 			"obj-7::obj-42::obj-20" : [ "Show Particle Settings[6]", "live.text", 0 ],
+			"obj-7::obj-42::obj-24" : [ "live.text[7]", "live.text", 0 ],
 			"obj-7::obj-42::obj-35" : [ "live.text[61]", "live.text", 0 ],
 			"obj-7::obj-42::obj-8" : [ "live.text[62]", "live.text", 0 ],
 			"obj-7::obj-42::obj-9" : [ "slider-[9]", "slider-[2]", 0 ],
 			"obj-7::obj-43::obj-20" : [ "Show Particle Settings[7]", "live.text", 0 ],
+			"obj-7::obj-43::obj-24" : [ "live.text[8]", "live.text", 0 ],
 			"obj-7::obj-43::obj-35" : [ "live.text[64]", "live.text", 0 ],
 			"obj-7::obj-43::obj-8" : [ "live.text[63]", "live.text", 0 ],
 			"obj-7::obj-43::obj-9" : [ "slider-[10]", "slider-[2]", 0 ],
 			"obj-7::obj-44::obj-20" : [ "Show Particle Settings[8]", "live.text", 0 ],
+			"obj-7::obj-44::obj-24" : [ "live.text[9]", "live.text", 0 ],
 			"obj-7::obj-44::obj-35" : [ "live.text[65]", "live.text", 0 ],
 			"obj-7::obj-44::obj-8" : [ "live.text[66]", "live.text", 0 ],
 			"obj-7::obj-44::obj-9" : [ "slider-[11]", "slider-[2]", 0 ],
 			"obj-7::obj-45::obj-20" : [ "Show Particle Settings[9]", "live.text", 0 ],
+			"obj-7::obj-45::obj-24" : [ "live.text[10]", "live.text", 0 ],
 			"obj-7::obj-45::obj-35" : [ "live.text[76]", "live.text", 0 ],
 			"obj-7::obj-45::obj-8" : [ "live.text[67]", "live.text", 0 ],
 			"obj-7::obj-45::obj-9" : [ "slider-[12]", "slider-[2]", 0 ],
 			"obj-7::obj-46::obj-20" : [ "Show Particle Settings[10]", "live.text", 0 ],
+			"obj-7::obj-46::obj-24" : [ "live.text[19]", "live.text", 0 ],
 			"obj-7::obj-46::obj-35" : [ "live.text[68]", "live.text", 0 ],
 			"obj-7::obj-46::obj-8" : [ "live.text[77]", "live.text", 0 ],
 			"obj-7::obj-46::obj-9" : [ "slider-[13]", "slider-[2]", 0 ],
 			"obj-7::obj-47::obj-20" : [ "Show Particle Settings[11]", "live.text", 0 ],
+			"obj-7::obj-47::obj-24" : [ "live.text[20]", "live.text", 0 ],
 			"obj-7::obj-47::obj-35" : [ "live.text[78]", "live.text", 0 ],
 			"obj-7::obj-47::obj-8" : [ "live.text[69]", "live.text", 0 ],
 			"obj-7::obj-47::obj-9" : [ "slider-[14]", "slider-[2]", 0 ],
 			"obj-7::obj-48::obj-20" : [ "Show Particle Settings[12]", "live.text", 0 ],
+			"obj-7::obj-48::obj-24" : [ "live.text[21]", "live.text", 0 ],
 			"obj-7::obj-48::obj-35" : [ "live.text[79]", "live.text", 0 ],
 			"obj-7::obj-48::obj-8" : [ "live.text[80]", "live.text", 0 ],
 			"obj-7::obj-48::obj-9" : [ "slider-[15]", "slider-[2]", 0 ],
 			"obj-7::obj-49::obj-20" : [ "Show Particle Settings[13]", "live.text", 0 ],
+			"obj-7::obj-49::obj-24" : [ "live.text[22]", "live.text", 0 ],
 			"obj-7::obj-49::obj-35" : [ "live.text[70]", "live.text", 0 ],
 			"obj-7::obj-49::obj-8" : [ "live.text[71]", "live.text", 0 ],
 			"obj-7::obj-49::obj-9" : [ "slider-[16]", "slider-[2]", 0 ],
 			"obj-7::obj-50::obj-20" : [ "Show Particle Settings[14]", "live.text", 0 ],
+			"obj-7::obj-50::obj-24" : [ "live.text[23]", "live.text", 0 ],
 			"obj-7::obj-50::obj-35" : [ "live.text[81]", "live.text", 0 ],
 			"obj-7::obj-50::obj-8" : [ "live.text[82]", "live.text", 0 ],
 			"obj-7::obj-50::obj-9" : [ "slider-[17]", "slider-[2]", 0 ],
 			"obj-7::obj-56" : [ "live.numbox[17]", "live.numbox", 0 ],
 			"obj-7::obj-74::obj-20" : [ "Show Particle Settings[1]", "live.text", 0 ],
+			"obj-7::obj-74::obj-24" : [ "live.text[2]", "live.text", 0 ],
 			"obj-7::obj-74::obj-35" : [ "live.text[53]", "live.text", 0 ],
 			"obj-7::obj-74::obj-8" : [ "live.text[48]", "live.text", 0 ],
 			"obj-7::obj-74::obj-9" : [ "slider-[3]", "slider-[2]", 0 ],
@@ -673,7 +683,8 @@
 				"0" : 				{
 					"index" : 0,
 					"name" : "",
-					"parameters" : [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+					"parameters" : [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+					"buttons" : [ "-", "-", "-", "-", "-", "-", "-", "-" ]
 				}
 
 			}
@@ -708,7 +719,7 @@
 				}
 ,
 				"obj-4::obj-123::obj-82" : 				{
-					"parameter_longname" : "live.text[18]"
+					"parameter_longname" : "live.text[72]"
 				}
 ,
 				"obj-4::obj-16" : 				{
@@ -899,6 +910,10 @@
 					"parameter_longname" : "Show Particle Settings[17]"
 				}
 ,
+				"obj-7::obj-107::obj-24" : 				{
+					"parameter_longname" : "live.text[3]"
+				}
+,
 				"obj-7::obj-107::obj-35" : 				{
 					"parameter_longname" : "live.text[50]"
 				}
@@ -909,6 +924,10 @@
 ,
 				"obj-7::obj-123::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[16]"
+				}
+,
+				"obj-7::obj-123::obj-24" : 				{
+					"parameter_longname" : "live.text[1]"
 				}
 ,
 				"obj-7::obj-123::obj-35" : 				{
@@ -923,6 +942,10 @@
 					"parameter_longname" : "Show Particle Settings[2]"
 				}
 ,
+				"obj-7::obj-1::obj-24" : 				{
+					"parameter_longname" : "live.text[4]"
+				}
+,
 				"obj-7::obj-1::obj-35" : 				{
 					"parameter_longname" : "live.text[54]"
 				}
@@ -931,8 +954,16 @@
 					"parameter_longname" : "live.text[51]"
 				}
 ,
+				"obj-7::obj-35" : 				{
+					"parameter_longname" : "live.text[183]"
+				}
+,
 				"obj-7::obj-36::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[3]"
+				}
+,
+				"obj-7::obj-36::obj-24" : 				{
+					"parameter_longname" : "live.text[5]"
 				}
 ,
 				"obj-7::obj-36::obj-35" : 				{
@@ -943,8 +974,20 @@
 					"parameter_longname" : "live.text[55]"
 				}
 ,
+				"obj-7::obj-38" : 				{
+					"parameter_longname" : "live.text[184]"
+				}
+,
+				"obj-7::obj-4" : 				{
+					"parameter_longname" : "live.text[182]"
+				}
+,
 				"obj-7::obj-40::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[4]"
+				}
+,
+				"obj-7::obj-40::obj-24" : 				{
+					"parameter_longname" : "live.text[18]"
 				}
 ,
 				"obj-7::obj-40::obj-35" : 				{
@@ -959,6 +1002,10 @@
 					"parameter_longname" : "Show Particle Settings[5]"
 				}
 ,
+				"obj-7::obj-41::obj-24" : 				{
+					"parameter_longname" : "live.text[6]"
+				}
+,
 				"obj-7::obj-41::obj-35" : 				{
 					"parameter_longname" : "live.text[60]"
 				}
@@ -969,6 +1016,10 @@
 ,
 				"obj-7::obj-42::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[6]"
+				}
+,
+				"obj-7::obj-42::obj-24" : 				{
+					"parameter_longname" : "live.text[7]"
 				}
 ,
 				"obj-7::obj-42::obj-35" : 				{
@@ -983,6 +1034,10 @@
 					"parameter_longname" : "Show Particle Settings[7]"
 				}
 ,
+				"obj-7::obj-43::obj-24" : 				{
+					"parameter_longname" : "live.text[8]"
+				}
+,
 				"obj-7::obj-43::obj-35" : 				{
 					"parameter_longname" : "live.text[64]"
 				}
@@ -993,6 +1048,10 @@
 ,
 				"obj-7::obj-44::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[8]"
+				}
+,
+				"obj-7::obj-44::obj-24" : 				{
+					"parameter_longname" : "live.text[9]"
 				}
 ,
 				"obj-7::obj-44::obj-35" : 				{
@@ -1007,6 +1066,10 @@
 					"parameter_longname" : "Show Particle Settings[9]"
 				}
 ,
+				"obj-7::obj-45::obj-24" : 				{
+					"parameter_longname" : "live.text[10]"
+				}
+,
 				"obj-7::obj-45::obj-35" : 				{
 					"parameter_longname" : "live.text[76]"
 				}
@@ -1017,6 +1080,10 @@
 ,
 				"obj-7::obj-46::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[10]"
+				}
+,
+				"obj-7::obj-46::obj-24" : 				{
+					"parameter_longname" : "live.text[19]"
 				}
 ,
 				"obj-7::obj-46::obj-35" : 				{
@@ -1031,6 +1098,10 @@
 					"parameter_longname" : "Show Particle Settings[11]"
 				}
 ,
+				"obj-7::obj-47::obj-24" : 				{
+					"parameter_longname" : "live.text[20]"
+				}
+,
 				"obj-7::obj-47::obj-35" : 				{
 					"parameter_longname" : "live.text[78]"
 				}
@@ -1041,6 +1112,10 @@
 ,
 				"obj-7::obj-48::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[12]"
+				}
+,
+				"obj-7::obj-48::obj-24" : 				{
+					"parameter_longname" : "live.text[21]"
 				}
 ,
 				"obj-7::obj-48::obj-35" : 				{
@@ -1055,6 +1130,10 @@
 					"parameter_longname" : "Show Particle Settings[13]"
 				}
 ,
+				"obj-7::obj-49::obj-24" : 				{
+					"parameter_longname" : "live.text[22]"
+				}
+,
 				"obj-7::obj-49::obj-35" : 				{
 					"parameter_longname" : "live.text[70]"
 				}
@@ -1065,6 +1144,10 @@
 ,
 				"obj-7::obj-50::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[14]"
+				}
+,
+				"obj-7::obj-50::obj-24" : 				{
+					"parameter_longname" : "live.text[23]"
 				}
 ,
 				"obj-7::obj-50::obj-35" : 				{
@@ -1081,6 +1164,10 @@
 ,
 				"obj-7::obj-74::obj-20" : 				{
 					"parameter_longname" : "Show Particle Settings[1]"
+				}
+,
+				"obj-7::obj-74::obj-24" : 				{
+					"parameter_longname" : "live.text[2]"
 				}
 ,
 				"obj-7::obj-74::obj-35" : 				{
@@ -1164,6 +1251,12 @@
 				"bootpath" : "~/Documents/Max 9/Packages/modulo/patchers/input",
 				"patcherrelativepath" : "../../../modulo/patchers/input",
 				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "random.svg",
+				"bootpath" : "C74:/media/max/picts/m4l-picts",
+				"type" : "svg",
 				"implicit" : 1
 			}
  ],
