@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 2,
+            "minor": 2,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 92.0, 1196.0, 739.0 ],
+        "rect": [ 94.0, -922.0, 1196.0, 739.0 ],
         "default_fontname": "Ableton Sans Medium",
         "gridonopen": 2,
         "gridsize": [ 10.0, 10.0 ],
@@ -115,8 +115,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 2,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -871,8 +871,13 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 9.0, 102.0, 363.0, 22.0 ],
+                    "saved_attribute_attributes": {
+                        "textcolor": {
+                            "expression": "themecolor.live_control_fg_off_zombie"
+                        }
+                    },
                     "text": "Externals: https://learn.flucoma.org/reference/mlpclassifier/",
-                    "textcolor": [ 0.274509803921569, 0.274509803921569, 0.274509803921569, 1.0 ]
+                    "textcolor": [ 0.5763683678354504, 0.5763682295406116, 0.5763682656792625, 1.0 ]
                 }
             },
             {
